@@ -1,4 +1,4 @@
-# GPT-2-Transformer-Trainer
+# GPT-2 Transformer Trainer
 Custom GPT-2 transformer trainer for PDF/text datasets.
 
 Author: Timothy Johnson <br>
@@ -43,12 +43,32 @@ Date: May 2024
 📁 Code Structure
 
 .<br>
-dracula-ai/<br>
+gpt2-transformer-trainer/<br>
 ├── data/<br> 
-│   └── data.sh &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Script to download, preprocess, or organize text/PDF datasets for training.<br>
+│   └── data.sh &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Script to download, preprocess, or organize datasets.<br>
+├── week1/<br> 
+│   └── process.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Initial text/PDF processing utilities.<br>
+│   └── tokenizer.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; GPT-2 tokenization utilities using tiktoken.<br>
+├── week2/<br> 
+│   └── dataloader.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; PyTorch DataLoader setup for batching input tensors.<br>
+│   └── process.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Additional preprocessing and dataset transformations.<br>
+├── week3/<br> 
+│   └── 2_6_sampling.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Sampling techniques for model outputs.<br>
+│   └── 2_7_embeddings.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Embedding layer implementations.<br>
+│   └── 2_8_positional.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Positional encoding logic.<br>
+│   └── 3_3_1_untrainable.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Untrainable parameter examples / experiments.<br>
+│   └── 3_3_2_trainable.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Trainable parameter examples / experiments.<br>
+│   └── dataloader.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Additional DataLoader utilities.<br>
+├── week4/<br> 
+│   └── 3_4_1_manual_attention.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Manual attention mechanism implementation.<br>
+│   └── 3_4_2_compact_class.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Compact attention module class.<br>
+│   └── 3_4_3_multi_head.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Multi-head attention implementation.<br>
+│   └── 3_5_1_causal_mask.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Causal mask for autoregressive modeling.<br>
+│   └── 3_5_2_dropout.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Dropout layer and regularization experiments.<br>
+│   └── 3_5_3_causal_class.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Causal attention class combining layers.<br>
 ├── week5/<br> 
-│   └── gpt_train.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Main training script that fine-tunes the GPT-2 model on prepared datasets using PyTorch and tiktoken.<br>
-│   └── previous_chapters.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Utility script for loading, concatenating, or processing text chunks from previous data segments for model input.<br>
+│   └── gpt_train.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Main GPT-2 training script using PyTorch.<br>
+│   └── previous_chapters.py &nbsp;&nbsp;&nbsp;---&nbsp;&nbsp;&nbsp; Utilities for loading/processing prior text segments.<br>
 
 ⚙️ How It Works
 
@@ -108,6 +128,10 @@ dracula-ai/<br>
       python src/gpt_train.py
 
       ⚠️ Requires Python 3.8+ and PyTorch installed (https://pytorch.org/get-started)
+
+📚 References / Learning Resources
+
+    - Deep Learning with PyTorch, Luca Antiga et al., Manning Publications
 
 🪪 License
 
